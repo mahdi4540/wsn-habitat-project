@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>WSN for Habitat Monitoring — Project Page</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; max-width:900px; margin:36px auto; line-height:1.5; color:#111; }
+    header { display:flex; align-items:center; gap:16px; }
+    h1 { margin:0; font-size:28px; }
+    .meta { color:#555; margin-bottom:12px; }
+    .hero { background:#f6f7fb; padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(12,20,40,0.04); }
+    section { margin-top:22px; }
+    .pdf-wrap { margin-top:12px; border:1px solid #e6e9ef; border-radius:8px; overflow:hidden; }
+    footer { margin-top:32px; color:#666; font-size:13px; }
+    .q { margin-top:10px; padding:12px; background:#fff; border-radius:8px; border:1px solid #eef2ff; }
+    a.button { display:inline-block; margin-top:8px; padding:8px 12px; background:#2563eb; color:white; border-radius:8px; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Analysis of Wireless Sensor Networks for Habitat Monitoring (Polastre et al., 2004)</h1>
+      <div class="meta">Prepared by: Mahdi Chowdhury — Project page for EECS 507</div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <strong>Short summary</strong>
+    <p>
+      Polastre et al. (2004) present one of the first real-world deployments of low-power wireless sensor networks (WSNs) for habitat monitoring (Great Duck Island). Their multi-tiered design, comprising tiny battery-powered in-burrow and surface motes, patch-level gateways, and remote base-station infrastructure, demonstrated the feasibility of long-term ecological measurement at organism scales. Key contributions include practical packaging for harsh outdoor environments, sampling strategies for multi-parameter sensing (temperature, humidity, light, PIR occupancy), power-management lessons, and careful analysis of node failure modes and network-level packet-loss correlations. The study emphasized that environmental embedding drives system behavior — anomalous sensor readings are often predictive of impending node failure — and it outlined direction for adaptive, self-healing WSNs.
+    </p>
+  </div>
+
+  <section>
+    <h2>Slides</h2>
+    <div class="pdf-wrap">
+      <embed src="507_Presentation.pdf" type="application/pdf" width="100%" height="600px" />
+    </div>
+    <p>
+      Download the slides: <a href="507_Presentation.pdf" class="button" download>Download PDF</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>Exploration & Discussion</h2>
+    <p>This section addresses the instructor prompts, contextualized for WSNs and habitat-monitoring applications.</p>
+
+    <div class="q">
+      <strong>Major companies & offerings</strong>
+      <p>
+        Historically and today, companies provide hardware (sensor motes, gateways), software platforms, and cloud services for sensor networks and IoT:
+        <ul>
+          <li><strong>Hardware vendors:</strong> Companies such as <em>Advantech</em>, <em>Libelium</em>, and <em>TE Connectivity</em> produce rugged sensor nodes and gateways. Startups (e.g., <em>Monnit</em>, <em>Waspmote</em>) also ship specialized environmental nodes.</li>
+          <li><strong>Connectivity & cloud:</strong> Amazon Web Services (AWS IoT), Microsoft Azure IoT, and Google Cloud IoT provide device management, ingestion, and analytics. Cellular/LPWAN carriers and platform vendors (e.g., <em>The Things Network</em>, <em>Helium</em>) support LoRaWAN connectivity for long-range low-power deployments.</li>
+          <li><strong>Software & platforms:</strong> Companies like <em>Particle</em>, <em>Losant</em>, and open-source stacks (e.g., RIOT OS, Contiki) provide firmware frameworks and dashboards. Data analytics and ML providers also package edge-to-cloud pipelines for anomaly detection.</li>
+        </ul>
+      </p>
+    </div>
+
+    <div class="q">
+      <strong>Marketplace segmentation</strong>
+      <p>
+        Segmentation is typically by <em>use case</em> (industrial telemetry, environmental monitoring, agriculture, wildlife research), by <em>connectivity</em> (short-range mesh, LPWAN, cellular), and by <em>deployment model</em> (research prototypes vs. commercial turnkey systems). Major players vary: large cloud vendors dominate data ingestion/analytics, specialized hardware vendors address rugged deployments, and niche startups serve ecological/research customers. Universities and government agencies remain important customers for habitat-focused WSNs.
+      </p>
+    </div>
+
+    <div class="q">
+      <strong>Business models & policy issues</strong>
+      <p>
+        Companies monetize via hardware sales, subscription services (device management, cloud ingestion, analytics), and professional services (deployment, calibration). Major costs include R&D for ruggedization and low-power design, field support, and cloud infrastructure. Privacy and policy issues are modest in habitat monitoring but arise when sensors capture imagery/audio (wildlife + human bycatch), requiring data governance and ethical review for human subjects. In commercial deployments, telemetry and location data can trigger privacy concerns and regulatory compliance.
+      </p>
+    </div>
+
+    <div class="q">
+      <strong>Standards</strong>
+      <p>
+        Standards include IEEE 802.15.4 (Zigbee, 6loWPAN), LoRaWAN, Bluetooth Low Energy, and MQTT/HTTP for application-layer messaging. Many de-facto standards exist in firmware and data models (e.g., SensorThings API). Some sectors adopt formal standards; others rely on ecosystem conventions.
+      </p>
+    </div>
+
+    <div class="q">
+      <strong>Research-to-market gaps</strong>
+      <p>
+        Capabilities in research prototypes — ultra-low-power edge ML, adaptive self-healing networks, and tiny multi-sensor fusion — are often slow to appear commercially due to cost, manufacturing complexity, and integration challenges. Reasons include limited market size for highly specialized ecological devices, long field-testing cycles, and high support costs for remote deployments.
+      </p>
+    </div>
+
+    <div class="q">
+      <strong>Commercial practice revealing research topics</strong>
+      <p>
+        Operational failures seen in field deployments (water ingress, battery chemistry behavior, correlated packet loss) highlight research needs: robust sensor packaging, predictive maintenance algorithms, and power-harvesting strategies. These topics may be under-investigated academically because long-term field trials are expensive and slow, and because interdisciplinary coordination (biology + EE + CS) is required.
+      </p>
+    </div>
+
+    <div class="q">
+      <strong>Unmet needs</strong>
+      <p>
+        Key unmet needs include truly maintenance-free power (reliable energy harvesting), reliable long-range low-power connectivity in challenging RF environments, and turnkey platforms geared to ecological researchers (affordable, small-form-factor, easy to deploy). These gaps remain because ecological deployments impose harsh constraints and have small commercial markets compared with industrial IoT.
+      </p>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Repo & Hosting instructions</h2>
+    <p>
+      I've included the slides PDF (copied into this package) and a simple webpage (this index). <strong>To make this permanently accessible until grades are assigned</strong>, deploy the contents to a public GitHub repository and enable GitHub Pages:
+      <ol>
+        <li>Create a new GitHub repo (e.g., <code>wsn-habitat-project</code>), commit the files (<code>index.html</code>, <code>507_Presentation.pdf</code>, <code>README.md</code>).</li>
+        <li>Push to GitHub, then in Settings → Pages enable the main branch as a site source. The page will be served at <code>https://&lt;yourusername&gt;.github.io/wsn-habitat-project/</code>.</li>
+        <li>Alternatively, upload the repo to another static host (Netlify, Vercel) or share the zipped repo attached below.</li>
+      </ol>
+      <p class="meta">Note: GitHub Pages is free and widely used for course repositories—it's a reliable way to keep content accessible through the grading period.</p>
+    </p>
+    <p>
+      The repository in this package contains:
+      <ul>
+        <li><code>index.html</code> — the webpage you just saw</li>
+        <li><code>507_Presentation.pdf</code> — slides uploaded with your message</li>
+        <li><code>README.md</code> — hosting and attribution info</li>
+      </ul>
+    </p>
+  </section>
+
+  <footer>
+    Last updated: November 29, 2025. If you want me to push this to a GitHub repo for you, provide a guest-access token or the repository details and I'll generate instructions or a ready-to-upload zip. (I cannot push to your GitHub account without credentials.)
+  </footer>
+</body>
+</html>
